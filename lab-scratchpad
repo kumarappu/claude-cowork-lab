@@ -1,0 +1,22 @@
+scratch for lab poc
+
+idea-
+I want build an internal  AI based platform for a Bank. You have to help me refine the ideas, provide the implementation plan and then acutally prototype it.  There are mutiple component of this Platform. one component provide a harness, where business user can create a long running workflow  for a typical business uses cases in commercial, corporate and  investment banking division. these workflow may utilize existing skills built or shared by other, mcp, deep agents, sub-agents, it can have planning, memory, context loading something provided by Langchain(deep-agent) or Claude Agent SDK... this product is suppose to replace another AI tool Rogo . Other componnets include some starter kit for buiding skills, mcps, agentic managed apps which can be deployed within our/platform run time or users run time but they should be able to leverage existing skills, mcp, they can also share skills through registry. 3rd platform is an admin portal which can be utilized to manage hosted apps for rback, running canary jobs, checking the health of mcp, agents,splunk, telemetry ,appydymamics, arize evaluation logs in one place.. even app hosted in a federated environment can be managed from here .. my first focus is to build the 1st component - deep agent harness.. but you have to first help me to validate this idea, then refine it, then help me to  develop brd as per enterrprise requiremnt , then I need implemnettaion plan, then finally build it.. all these artifacts has to be created, and later I want to put  this in github.. so that I can build it over multiple session.. you can also suggest me to best way to execute this so that I have a protype with live example wortking soon.. in each step suggest me what ai model I should use..  you can have clarifying questions ..
+
+Show more
+
+Thought process
+Thought process
+This is a strong, well-shaped idea — I'll give you my quick read, then lock scope before producing anything.
+
+Quick validation (short version): the three-component vision (harness → builder starter-kits → admin/observability portal) is coherent and maps cleanly to how enterprise agent platforms are actually structured. Starting with the Deep Agent Harness is the right call — it's the piece that creates immediate business value and pulls the other two along. The "replace Rogo" framing is useful but narrowing: Rogo is essentially a finance-research copilot, whereas what you're describing is a general long-running agentic workflow platform for CIB. That's a bigger and more defensible bet, and it plays directly to assets you already have here (the WF credit-memo, covenant-surveillance, and portfolio-trading spec skills are exactly the kind of reusable skills the harness would orchestrate).
+Which agent runtime should the harness be built on? This drives the architecture, BRD constraints, and prototype.
+Recommend and justify
+Which real CIB use case should the first live prototype workflow demonstrate?
+Covenant surveillance (Recommended)
+What format should the artifacts (validation, BRD, implementation plan) take?
+Markdown in a Git repo (Recommended)
+How far should I go in this session?
+Full sequence (Recommended)
+
+Before I start generating the validation memo, BRD, implementation plan, and prototype, I need four decisions from you so the artifacts point the right direction.
